@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Monudex",
+    "slug": "monudex",
+    "version": "0.0.1",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "permissions": ["CAMERA", "READ_MEDIA_IMAGES"]
+    },
+    "ios": {
+      "infoPlist": {
+        "NSCameraUsageDescription": "Nous avons besoin de la caméra pour scanner un monument.",
+        "NSPhotoLibraryUsageDescription": "Nous avons besoin d'accéder à vos photos pour importer une image."
+      }
+    }
+  }
+}
